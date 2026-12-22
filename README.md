@@ -35,3 +35,14 @@ YouTube video coming soon.
 ## Disclaimer
 
 This is an unofficial, non-commercial fan project and is not affiliated with or endorsed by Imagic. All rights to the original game and its intellectual property belong to their respective owners.
+
+## Screenshots
+
+### Title screen
+![Title screen](title.png)
+
+### Game selection
+![Game selection](menu.png)
+
+### Gameplay
+![Gameplay](gameplay.png)
