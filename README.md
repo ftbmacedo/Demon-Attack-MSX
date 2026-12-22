@@ -46,3 +46,9 @@ This is an unofficial, non-commercial fan project and is not affiliated with or 
 
 ### Gameplay
 ![Gameplay](gameplay.png)
+
+## Gameplay video
+
+[![Demon Attack – MSX Edition](https://img.youtube.com/vi/3-WI5qiFwRs/maxresdefault.jpg)](https://www.youtube.com/watch?v=3-WI5qiFwRs)
+
+Click on the image above to watch the gameplay video on YouTube.
